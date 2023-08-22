@@ -16,4 +16,4 @@ Nossos requesitos são a colaboração do público em prol do nosso app, tendo e
 mapeamento dos locais – as casas de festas/bares poderão se cadastrar no aplicativo e assim atualizando as informações para os usuário, como por exemplo, a faixa etária do evento, a lotação da casa, promoções da casa
 escalar o aplicativo – com redes sociais e equipes de marketing o aplicativo pode se expandir mundialmente 
 donos de festa do valor do app – os donos de festas/bares terão que pagar uma pequena taxa para  conseguir se cadastrar, entretanto todos poderão de beneficiar
-segurança do app – contratando uma equipe de cibersegurança .
+segurança do app – contratando uma equipe de cibersegurança.
