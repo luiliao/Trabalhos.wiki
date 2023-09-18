@@ -17,3 +17,5 @@ mapeamento dos locais – as casas de festas/bares poderão se cadastrar no apli
 escalar o aplicativo – com redes sociais e equipes de marketing o aplicativo pode se expandir mundialmente 
 donos de festa do valor do app – os donos de festas/bares terão que pagar uma pequena taxa para  conseguir se cadastrar, entretanto todos poderão de beneficiar
 segurança do app – contratando uma equipe de cibersegurança.
+
+![projeto](https://github.com/luiliao/TG0/assets/142855509/4de53c23-41ba-4247-9d0c-317039327c03)
