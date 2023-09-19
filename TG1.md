@@ -1,31 +1,11 @@
-# Descrição Numerada da criação de conta e primeiro uso.
-
-* Cliente escolhe criar uma conta.
-*  Sistema apresenta formas de criar de conta.
-*  Cliente escolhe a forma deseja de criação .
-*  Sistema valida a conta.
-*  Cliente tem sua conta validada e ativada.
-*  Sistema solicita acesso a localização.
-* Cliente concede acesso a localização atual ou insere um endereço.
-* Cliente seleciona suas preferências de local.
-* Sistemas faz o processamento de todas as informações e apresenta ao cliente as melhores opções.
-* Cliente seleciona sua opção desejada.
-* Sistemas apresenta todas as informações do local escolhido.
-
-# Descrição Numerada da primeira avaliação / Feedback
-
-* Cliente abre o aplicativo
-* Sistema apresenta a tela inicial.
-* Cliente seleciona evento/ local.
-* Sistema apresenta questionário de avaliação.
-* Cliente inicia o processo de avaliação.
-* Sistema apresenta a primeira pergunta: “Higiene do local”.
-* Cliente da um nota de 0 a 5 e pode adicionar um comentário.
-* Sistema apresenta a segunda pergunta: “Atendimento do local”.
-* Cliente da um nota de 0 a 5 e pode adicionar um comentário.
-* Sistema apresenta a terceira pergunta: “Custos do local”
-* Cliente da um nota de 0 a 5 e pode adicionar um comentário.
-* Sistema apresenta a quarta pergunta: “Compatibilidade da descrição do evento”.
-* Cliente da um nota de 0 a 5 e pode adicionar um comentário.
-* Sistema apresenta a quinta pergunta: “Organização do Local”.
-* Cliente da um nota de 0 a 5 e pode adicionar um comentário.
+# Descrição Numerada da criação de conta, primeiro uso e avaliação.
+1.	Cliente escolhe criar uma conta.
+2.	Sistema faz a inclusão e ativação da conta no banco de dados.
+3.	Cliente insere endereço.
+4.	Sistema faz a inclusão do endereço no banco de dados.
+5.	Cliente seleciona suas preferências de local.
+6.	Sistemas faz o processamento de todas as informações e apresenta ao cliente as melhores opções.
+7.	Cliente seleciona sua opção desejada.
+8.	Sistemas apresenta todas as informações do local escolhido.
+9.	Sistema apresenta o questionário de avaliação.
+10.	Cliente inicia o questionário de avaliação.
