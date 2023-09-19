@@ -29,6 +29,3 @@
 * Cliente da um nota de 0 a 5 e pode adicionar um comentário.
 * Sistema apresenta a quinta pergunta: “Organização do Local”.
 * Cliente da um nota de 0 a 5 e pode adicionar um comentário.
-
-![1](https://github.com/luiliao/TG1/assets/142855509/0be8502d-fee7-401c-82ef-6c6d667a2ff1)
-![2](https://github.com/luiliao/TG1/assets/142855509/e2dabeac-e7d1-47c4-a629-fb48116bdea8)
