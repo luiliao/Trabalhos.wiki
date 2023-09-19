@@ -9,3 +9,5 @@
 8.	Sistemas apresenta todas as informações do local escolhido.
 9.	Sistema apresenta o questionário de avaliação.
 10.	Cliente inicia o questionário de avaliação.
+
+![TG1](https://github.com/luiliao/Trabalhos/assets/142855509/b0c03869-b7b2-4bd2-8226-1ac6e70d911e)
